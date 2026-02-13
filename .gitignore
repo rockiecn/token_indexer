@@ -1,0 +1,44 @@
+cd ~/work/tokens/token_indexer
+cat > .gitignore << 'EOF'
+# 数据库文件
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# 二进制程序
+token_indexer
+token_indexer.exe
+test_bsc
+test_bsc.exe
+test_base
+test_base.exe
+
+# Go编译输出
+bin/
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# 测试缓存
+*.test
+*.test.exe
+*.prof
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 环境配置
+.env
+.env.local
+EOF
